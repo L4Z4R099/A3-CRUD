@@ -1,0 +1,17 @@
+C:\Users\lvizc\source\repos\LazaroVizcarra_A3\Actividad3_CRUD\bin\Debug\Actividad3_CRUD.exe.config
+C:\Users\lvizc\source\repos\LazaroVizcarra_A3\Actividad3_CRUD\bin\Debug\Actividad3_CRUD.exe
+C:\Users\lvizc\source\repos\LazaroVizcarra_A3\Actividad3_CRUD\bin\Debug\Actividad3_CRUD.pdb
+C:\Users\lvizc\source\repos\LazaroVizcarra_A3\Actividad3_CRUD\obj\Debug\Actividad3_CRUD.csproj.AssemblyReference.cache
+C:\Users\lvizc\source\repos\LazaroVizcarra_A3\Actividad3_CRUD\obj\Debug\Actividad3_CRUD.CrudCliente.resources
+C:\Users\lvizc\source\repos\LazaroVizcarra_A3\Actividad3_CRUD\obj\Debug\Actividad3_CRUD.CrudCompra.resources
+C:\Users\lvizc\source\repos\LazaroVizcarra_A3\Actividad3_CRUD\obj\Debug\Actividad3_CRUD.CrudProducto.resources
+C:\Users\lvizc\source\repos\LazaroVizcarra_A3\Actividad3_CRUD\obj\Debug\Actividad3_CRUD.CrudProveedor.resources
+C:\Users\lvizc\source\repos\LazaroVizcarra_A3\Actividad3_CRUD\obj\Debug\Actividad3_CRUD.LoginSeguridad.resources
+C:\Users\lvizc\source\repos\LazaroVizcarra_A3\Actividad3_CRUD\obj\Debug\Actividad3_CRUD.Menu.resources
+C:\Users\lvizc\source\repos\LazaroVizcarra_A3\Actividad3_CRUD\obj\Debug\Actividad3_CRUD.ProductosCaballeros.resources
+C:\Users\lvizc\source\repos\LazaroVizcarra_A3\Actividad3_CRUD\obj\Debug\Actividad3_CRUD.ProductosDamas.resources
+C:\Users\lvizc\source\repos\LazaroVizcarra_A3\Actividad3_CRUD\obj\Debug\Actividad3_CRUD.Properties.Resources.resources
+C:\Users\lvizc\source\repos\LazaroVizcarra_A3\Actividad3_CRUD\obj\Debug\Actividad3_CRUD.csproj.GenerateResource.cache
+C:\Users\lvizc\source\repos\LazaroVizcarra_A3\Actividad3_CRUD\obj\Debug\Actividad3_CRUD.csproj.CoreCompileInputs.cache
+C:\Users\lvizc\source\repos\LazaroVizcarra_A3\Actividad3_CRUD\obj\Debug\Actividad3_CRUD.exe
+C:\Users\lvizc\source\repos\LazaroVizcarra_A3\Actividad3_CRUD\obj\Debug\Actividad3_CRUD.pdb
